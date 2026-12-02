@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Звонки</string>
+    <string name="widget_description">Минималистичное расписание уроков, звонков и обратный отсчёт</string>
+    <string name="screen_title">Расписание</string>
+    <string name="widget_card_title">Статус виджета и фона</string>
+    <string name="btn_add_widget">Добавить виджет на экран</string>
+    <string name="btn_permissions">Разрешить фоновую работу / точные будильники</string>
+    <string name="btn_exact_alarm">Точные будильники</string>
+    <string name="btn_battery_opt">Без ограничений батареи</string>
+    <string name="status_exact_ok">Точные будильники: разрешены</string>
+    <string name="status_exact_off">Точные будильники: ограничены</string>
+    <string name="status_battery_ok">Фоновый режим: не ограничен</string>
+    <string name="status_battery_off">Фоновый режим: экономия энергии</string>
+    <string name="reset_schedule">Сбросить расписание</string>
+    <string name="edit_lesson_title">Редактировать урок</string>
+    <string name="label_subject">Предмет</string>
+    <string name="label_start_time">Начало (ЧЧ:ММ)</string>
+    <string name="label_end_time">Конец (ЧЧ:ММ)</string>
+    <string name="label_room">Кабинет</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="msg_widget_pinned">Запрос на добавление виджета отправлен</string>
+    <string name="msg_widget_pin_unsupported">Добавьте виджет вручную через меню виджетов рабочего стола</string>
+    <string name="msg_schedule_reset">Загружено базовое расписание</string>
+    <string name="msg_invalid_time">Формат времени: ЧЧ:ММ (например, 09:00)</string>
+</resources>

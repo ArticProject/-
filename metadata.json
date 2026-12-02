@@ -1,0 +1,6 @@
+{
+  "name": "Звонки",
+  "description": "Минималистичное расписание уроков, звонков и виджет с обратным отсчётом в реальном времени.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,17 @@
-<div align="center">
+# Звонки — расписание уроков, виджет и экран блокировки
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Скачать APK
 
-  <h1>Built with AI Studio</h2>
+**Прямая ссылка на скачивание APK (последняя сборка):**
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- [Скачать Zvonki.apk напрямую](releases/latest/download/Zvonki.apk)
+- Прямой URL: `https://github.com/OWNER/REPO/releases/latest/download/Zvonki.apk` *(автоматически подставляется GitHub Actions после первой сборки)*
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Все сборки также доступны на вкладке [Releases](releases).
 
-</div>
+## Возможности
+
+- Расписание звонков и уроков (ПН–ПТ) с редактированием предметов, времени и кабинетов
+- Виджет на главный экран с обратным отсчётом до звонка и гибкой кастомизацией в стиле iOS 26 Liquid Glass
+- Живой таймер на экране блокировки (время до звонка, следующий урок и кабинет)
+- Светлая и тёмная темы оформления
