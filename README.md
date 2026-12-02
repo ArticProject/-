@@ -2,13 +2,10 @@
 
 ## Скачать APK
 
-Прямая ссылка на скачивание последней сборки APK:
+**Прямая ссылка для скачивания (файл уже лежит в репозитории):**
 
-- **[Скачать Zvonki.apk (прямая ссылка)](https://github.com/ArticProject/-/releases/latest/download/Zvonki.apk)**
-- Страница всех релизов: https://github.com/ArticProject/-/releases
-- Статус сборки (GitHub Actions): https://github.com/ArticProject/-/actions
-
-> Если ссылка открывает 404 — подождите 1–2 минуты после пуша, пока завершится сборка во вкладке [Actions](https://github.com/ArticProject/-/actions) и опубликуется релиз.
+- **[Скачать Zvonki.apk (прямая ссылка)](https://github.com/ArticProject/-/raw/main/Zvonki.apk)**
+- Страница файла в репозитории: https://github.com/ArticProject/-/blob/main/Zvonki.apk
 
 ## Возможности
 
