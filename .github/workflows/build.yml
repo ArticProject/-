@@ -56,26 +56,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release delete latest --yes || true
-          git push origin :refs/tags/latest || true
+          gh release delete latest --cleanup-tag --yes || true
           gh release create latest Zvonki.apk \
             --target "${{ github.sha }}" \
             --title "Звонки — актуальная сборка" \
             --notes "Прямая ссылка для скачивания APK: https://github.com/${{ github.repository }}/releases/latest/download/Zvonki.apk" \
             --latest
-
-      - name: Update README with direct repository download link
-        if: github.event_name != 'pull_request'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          DIRECT_URL="https://github.com/${{ github.repository }}/releases/latest/download/Zvonki.apk"
-          if [ -f README.md ] && grep -q "https://github.com/OWNER/REPO/releases/latest/download/Zvonki.apk" README.md; then
-            sed -i "s|https://github.com/OWNER/REPO/releases/latest/download/Zvonki.apk|${DIRECT_URL}|g" README.md
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "chore: update direct APK download link [skip ci]" || true
-            git push || true
-          fi
-          gh repo edit "${{ github.repository }}" --homepage "${DIRECT_URL}" || true
